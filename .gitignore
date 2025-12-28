@@ -14,3 +14,6 @@ wheels/
 
 # SQLite database
 *.sqlite3
+
+# Elastic Beanstalk Files
+.elasticbeanstalk/app_versions/*
