@@ -19,6 +19,7 @@
 
           buildInputs = with pkgs; [
             bashInteractive
+            postgresql
             uv
           ];
         };
