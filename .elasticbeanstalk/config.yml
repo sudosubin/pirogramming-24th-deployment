@@ -1,6 +1,6 @@
 branch-defaults:
   main:
-    environment: null
+    environment: pirogramming-24th-deployment-main
     group_suffix: null
 global:
   application_name: pirogramming-24th-deployment
