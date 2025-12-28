@@ -1,0 +1,18 @@
+branch-defaults:
+  main:
+    environment: null
+    group_suffix: null
+global:
+  application_name: pirogramming-24th-deployment
+  branch: null
+  default_ec2_keyname: pirogramming-24th-deployment
+  default_platform: Docker running on 64bit Amazon Linux 2023
+  default_region: ap-northeast-2
+  include_git_submodules: true
+  instance_profile: null
+  platform_name: null
+  platform_version: null
+  profile: sudosubin
+  repository: null
+  sc: git
+  workspace_type: Application
