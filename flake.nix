@@ -15,6 +15,8 @@
     {
       devShells = forAllSystems (pkgs: {
         default = pkgs.mkShell {
+          PYTHONWARNINGS = "ignore::SyntaxWarning";
+
           buildInputs = with pkgs; [
             bashInteractive
             uv
