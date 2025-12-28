@@ -4,4 +4,4 @@
 
 ## Requirements
 
-- uv
+- uv (0.9.18)
